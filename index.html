@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía de MailBranch</title>
+<meta name="claude:search" content="Guía en español de MailBranch, un gestor de correo de escritorio para Windows, Mac y Linux. Explica sus ventajas, cómo instalarlo y conectar la cuenta, cómo usarlo a diario y para qué sirve cada función, ajuste y atajo. Manual de usuario y página de presentación con capturas, en naranja y grafito.">
+<meta name="description" content="MailBranch ordena tu correo por lo que falta hacer. Cómo instalarlo, configurarlo y aprovechar cada función, en Windows, Mac y Linux.">
+<meta property="og:title" content="Guía de MailBranch">
+<meta property="og:description" content="Tu correo, ordenado por lo que falta hacer. En Windows, Mac y Linux.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rmardonest.github.io/mailbranch-releases/">
+<meta property="og:image" content="https://rmardonest.github.io/mailbranch-releases/img/conversacion.jpg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1c1e);--alt:light-dark(#f3f1ef,#262628);--ink:light-dark(#1d1d1f,#f2f2f4);--mute:light-dark(#5c5c62,#b0b0b8);--line:light-dark(#d9d5d1,#3d3d42);--fill:#b34d18;--link:light-dark(#a34412,#ff9f6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header,section,footer{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+header>*,section>*,footer>*,nav>div{max-width:1160px;margin-inline:auto}
+section>.sub{margin-top:clamp(32px,4vw,56px)}
+section:nth-of-type(even){background:var(--alt)}
+h1,h2,h3{line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,56px);max-width:15em}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
+h3{font-size:21px;margin-bottom:8px}
+p,ul,ol{margin:0 0 14px;max-width:68ch}section>p,section>ul,section>ol{margin-inline:auto;max-width:1160px}section>p{padding-right:max(0px,calc(100% - 68ch))}
+ul,ol{padding-left:1.3em}li{margin-bottom:6px}
+a{color:var(--link)}a:focus-visible,summary:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+img{display:block;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+figure{margin:0}figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+kbd{font:600 14px/1 Inter,system-ui,sans-serif;display:inline-block;padding:4px 7px;border-radius:6px;border:1px solid var(--line);background:var(--bg);white-space:nowrap}
+code{font-size:.92em;background:light-dark(#0000000d,#ffffff17);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;margin:8px auto 20px}th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}th{font-weight:600;color:var(--mute);font-size:14px}
+.st{font-weight:600;white-space:nowrap}.st::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:9px}
+header{background:var(--fill);color:#fff;padding-bottom:0}
+header p{font-size:19px;margin-block:18px 24px;margin-inline:0;max-width:44em}header .in{margin-bottom:clamp(28px,4vw,48px)}
+header img{border:0;border-radius:14px 14px 0 0;width:100%;box-shadow:0 -4px 50px #0005}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;margin-bottom:clamp(28px,5vw,56px)}.brand svg{width:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.brand span{margin-left:auto;font-weight:500;font-size:14px}
+.go{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:24px;font-weight:600;text-decoration:none;color:#fff;border:1px solid #fff9}.go a:first-child{background:#fff;color:#8f390c}.go a:focus-visible{outline-color:#fff}
+.lt{display:none}:root[data-theme=light] .lt{display:block}:root[data-theme=light] .dk{display:none}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]) .lt{display:block}:root:not([data-theme=dark]) .dk{display:none}}
+nav{background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}nav>div{display:flex;gap:22px;overflow-x:auto}nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;line-height:48px}nav a:hover{color:var(--link)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+.two{display:grid;gap:28px clamp(28px,5vw,72px);grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}.two+.two,.two+h3{margin-top:clamp(32px,4vw,56px)}
+.why{margin-top:28px}.why h3{font-size:19px}.why p{margin:0;color:var(--mute)}.why div{border-top:2px solid var(--ink);padding-top:14px}
+.step{counter-reset:s;list-style:none;padding:0;max-width:1160px;margin:28px auto 0}.step>li{counter-increment:s;position:relative;padding:0 0 34px 60px;margin:0}.step>li::before{content:counter(s);position:absolute;left:0;top:-5px;width:38px;height:38px;border-radius:50%;background:var(--fill);color:#fff;font-weight:700;display:grid;place-items:center}
+details{border-bottom:1px solid var(--line);padding:4px 0}summary{cursor:pointer;font-weight:600;padding:12px 0}details>:last-child{margin-bottom:16px}
+footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0 8px}footer>p{margin-inline:auto;max-width:1160px}
+@media(max-width:600px){header img{aspect-ratio:5/6;object-fit:cover;object-position:right}.step>li{padding-left:0}.step>li::before{position:static;margin-bottom:10px}.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="in">
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.22</b></span></div>
+  <h1>Tu correo, ordenado por lo que falta hacer</h1>
+  <p>MailBranch muestra qué te toca responder, qué esperas de otros y qué delegaste, por proyecto. Funciona con tu cuenta de siempre, en Windows, Mac y Linux.</p>
+  <div class="go"><a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">Descargar MailBranch</a><a href="#empezar">Cómo empezar</a></div>
+ </div>
+ <img class="dk" src="img/conversacion.jpg" width="1920" height="1230" alt="MailBranch en tema oscuro: a la izquierda los estados y proyectos, al centro la lista y a la derecha una conversación en vista de chat con una nota privada">
+ <img class="lt" src="img/claro.jpg" width="1920" height="1230" alt="MailBranch en tema claro: a la izquierda los estados y proyectos, al centro la lista y a la derecha una conversación en vista de chat con una nota privada">
+</header>
+<nav aria-label="Secciones"><div><a href="#ventajas">Ventajas</a><a href="#empezar">Empezar</a><a href="#dia">Día a día</a><a href="#leer">Leer</a><a href="#escribir">Escribir</a><a href="#delegar">Delegar y agendar</a><a href="#ordenar">Proyectos y reglas</a><a href="#claude">Claude</a><a href="#apariencia">Tema</a><a href="#ajustes">Ajustes</a><a href="#actualizar">Actualizaciones</a><a href="#atajos">Atajos</a><a href="#saber">Privacidad y límites</a><a href="#problemas">Problemas</a></div></nav>
+<main>
+<section id="ventajas">
+ <h2>Por qué usarlo</h2>
+ <p>En una bandeja común, lo leído se pierde aunque siga pendiente. Aquí cada conversación tiene un estado y un proyecto, así que nada depende de tu memoria.</p>
+ <div class="two why">
+  <div><h3>Sabes a quién le toca</h3><p>Seis estados responden quién debe dar el siguiente paso: tú, la otra persona o alguien de tu equipo.</p></div>
+  <div><h3>Lees conversaciones, no citas repetidas</h3><p>Los correos se ven como un chat, con el historial citado separado por persona y fecha. También ves quién entró o salió de la copia.</p></div>
+  <div><h3>Delegas sin perder el hilo</h3><p>Anotas a quién, qué y para cuándo. Ves los días que lleva, lo vencido y si la persona ya respondió.</p></div>
+  <div><h3>Se ordena solo</h3><p>Las reglas y los proyectos clasifican el correo nuevo. Las respuestas heredan el proyecto de su conversación.</p></div>
+  <div><h3>Tu correo sigue donde está</h3><p>La app habla directo con tu servidor, sin nada en el medio. Puedes seguir usando el webmail, Outlook o Thunderbird.</p></div>
+  <div><h3>Claude ayuda y tú decides</h3><p>Si quieres, Claude busca, resume y deja borradores. Enviar y borrar lo dejamos solo en tus manos, a propósito.</p></div>
+ </div>
+</section>
+
+<section id="empezar" data-ayuda="h-cuenta">
+ <h2>Empieza en cuatro pasos</h2>
+ <ol class="step">
+  <li><h3>Descarga el archivo de tu equipo</h3>
+   <p>Todos están en la <a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">página de descargas</a>. No necesitas una cuenta.</p>
+   <table class="stack"><thead><tr><th>Equipo</th><th>Archivo que termina en</th><th>Cómo se instala</th></tr></thead><tbody>
+    <tr><td><b>Windows</b></td><td><code>.exe</code></td><td>Ábrelo. No pide permisos de administrador.</td></tr>
+    <tr><td><b>Mac con chip Apple</b></td><td><code>mac-arm64.dmg</code></td><td>Ábrelo y arrastra MailBranch a Aplicaciones.</td></tr>
+    <tr><td><b>Mac con Intel</b></td><td><code>mac-x64.dmg</code></td><td>Ábrelo y arrastra MailBranch a Aplicaciones.</td></tr>
+    <tr><td><b>Ubuntu o Debian</b></td><td><code>.deb</code></td><td>Doble clic, o <code>sudo apt install ./archivo.deb</code>.</td></tr>
+    <tr><td><b>Otro Linux</b></td><td><code>.AppImage</code></td><td>Dale permiso de ejecución y ábrelo, sin instalar.</td></tr>
+   </tbody></table></li>
+  <li><h3>Ábrela por primera vez</h3>
+   <p>La app aún no tiene firma de Microsoft ni de Apple, así que tu equipo mostrará un aviso.</p>
+   <ul><li><b>Windows:</b> presiona <b>Más información</b> y luego <b>Ejecutar de todas formas</b>.</li>
+   <li><b>Mac:</b> presiona <b>Listo</b>. Después ve a <b>Ajustes del Sistema → Privacidad y seguridad</b> y presiona <b>Abrir igualmente</b>.</li></ul></li>
+  <li><h3>Conecta tu cuenta</h3>
+   <div class="two"><div>
+    <p><b>Con Gmail o Google Workspace</b></p>
+    <ol><li>Activa la verificación en dos pasos de tu cuenta de Google.</li><li>Crea una <a href="https://myaccount.google.com/apppasswords">contraseña de aplicación</a>. Si no aparece la opción, la empresa puede tenerla bloqueada.</li><li>En MailBranch, elige <b>Google</b> en <b>Proveedor</b>, escribe tu correo y pega esa clave.</li></ol>
+    <p><b>Con otro correo</b></p>
+    <p>Necesitas el servidor IMAP (normalmente puerto 993) y el SMTP (465 o 587). Pídelos a quien administra tu correo. Si envías con otra cuenta, completa <b>Usuario SMTP distinto</b>. Marca <b>Aceptar certificado propio</b> solo si el servidor es interno.</p>
+    <p>Presiona <b>Probar</b> y, si conecta, <b>Guardar</b>.</p></div>
+    <figure><img src="img/cuenta.jpg" width="1470" height="918" loading="lazy" alt="Pantalla de cuenta con Google elegido como proveedor"><figcaption>Con Google, los servidores se completan solos.</figcaption></figure></div></li>
+  <li><h3>Crea tu primer proyecto</h3>
+   <p>Ve a <b>Ajustes → Proyectos → Agregar proyecto</b>. Ponle un nombre, un color y una etiqueta corta, como <code>portal</code>. Con dos o tres proyectos ya puedes partir.</p></li>
+ </ol>
+</section>
+
+<section id="dia" data-ayuda="h-inicio">
+ <h2>El día a día: una tecla por decisión</h2>
+ <p>Revisa la Entrada y dale un estado a cada conversación. Presiona el número con el correo abierto o seleccionado. El mismo número lo quita y <kbd>0</kbd> lo borra siempre.</p>
+ <table class="stack" data-ayuda="h-estados"><thead><tr><th>Tecla</th><th>Estado</th><th>Úsalo cuando</th></tr></thead><tbody>
+  <tr data-estado="por-responder"><td><kbd>1</kbd></td><td class="st" style="--c:#e5484d">Por responder</td><td>Te toca a ti.</td></tr>
+  <tr data-estado="esperando-respuesta"><td><kbd>2</kbd></td><td class="st" style="--c:#f5a524">Esperando respuesta</td><td>Ya escribiste y esperas a otra persona. Al responder se pone solo, salvo que desmarques la casilla.</td></tr>
+  <tr data-estado="seguimiento"><td><kbd>3</kbd></td><td class="st" style="--c:#3b8eff">Seguimiento</td><td>No es urgente, pero hay que volver a mirarlo.</td></tr>
+  <tr data-estado="resuelto"><td><kbd>4</kbd></td><td class="st" style="--c:#30a46c">Resuelto</td><td>Está terminado.</td></tr>
+  <tr data-estado="delegado"><td><kbd>5</kbd></td><td class="st" style="--c:#a78bfa">Delegado</td><td>Lo tiene alguien más, pero sigues siendo responsable.</td></tr>
+  <tr data-estado="agendado"><td><kbd>6</kbd></td><td class="st" style="--c:#2dd4bf">Agendado</td><td>No hay nada que hacer hasta un día y una hora.</td></tr>
+ </tbody></table>
+ <div class="two">
+  <div><h3>Una rutina que funciona</h3>
+   <ol><li><b>Al empezar</b>, entra a la <b>Entrada</b> y filtra por <b>Sin estado</b>. Es lo que falta clasificar.</li>
+   <li><b>Luego</b> trabaja en <b>Por responder</b>, de arriba abajo.</li>
+   <li><b>Antes de una reunión</b>, abre el proyecto o <b>Delegados</b> para ver qué está pendiente.</li>
+   <li><b>Al cerrar la semana</b>, revisa <b>Esperando respuesta</b> y <b>Seguimiento</b>. Insiste o marca <b>Resuelto</b>.</li></ol></div>
+  <figure><img src="img/clic-derecho.jpg" width="1920" height="1230" loading="lazy" alt="Menú de clic derecho sobre una conversación, con la lista de estados abierta"><figcaption>Si prefieres el mouse, el clic derecho tiene todas las acciones.</figcaption></figure>
+ </div>
+</section>
+
+<section id="leer" data-ayuda="h-leer">
+ <h2>Leer y encontrar</h2>
+ <div class="two">
+  <div><h3>La conversación</h3><ul>
+   <li><b>Chat o correo:</b> <kbd>v</kbd> cambia entre burbujas y la vista clásica con el formato original.</li>
+   <li><b>Quién está en copia:</b> cada mensaje muestra Para y CC. Quien se suma aparece con “+” y quien deja de estar, en “Salió”.</li>
+   <li><b>Panel o pantalla completa:</b> <kbd>f</kbd> amplía el correo, que crece desde el panel sin perder el punto de lectura. <kbd>Esc</kbd> vuelve al panel y, otra vez, lo cierra. Arrastra el borde para cambiar el ancho.</li>
+   <li><b>Adjuntos:</b> clic para abrirlos; clic derecho para <b>Guardar como…</b> Los ejecutables solo se pueden guardar.</li>
+   <li><b>Leído:</b> si recorres la lista con las flechas, un correo sigue sin leer hasta que te quedas unos dos segundos.</li></ul></div>
+  <div><h3>La lista</h3><ul>
+   <li><b>Al día sin interrumpirte:</b> lo nuevo aparece arriba y las demás filas se deslizan. Mientras se actualiza puedes seguir trabajando en la lista.</li>
+   <li><b>Filtros:</b> en la Entrada y en cada proyecto filtras por estado. <b>Es</b> muestra solo los marcados y <b>No es</b> los oculta.</li>
+   <li><b>Buscar:</b> <kbd>/</kbd> busca por asunto o persona. <b>Ver más resultados</b> trae los más antiguos.</li>
+   <li><b>Varias a la vez:</b> <kbd>Ctrl</kbd> o <kbd>Shift</kbd> más clic selecciona varias conversaciones. El cambio se aplica a todas.</li>
+   <li><b>Deshacer:</b> si archivas, mueves o eliminas por error, presiona <b>Deshacer</b> o <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
+   <li><b>Boletines:</b> reúne los correos automáticos y los que traen enlace para desuscribirse.</li>
+   <li><b>Carpetas:</b> al final de la barra lateral están Enviados, Archivados, Papelera y las tuyas.</li></ul></div>
+ </div>
+ <div class="two" data-ayuda="h-notas">
+  <div><h3>Notas privadas</h3>
+   <p>Escribe un apunte al final de la conversación, como lo que acordaste por teléfono. Queda entre los mensajes y se ve también en la lista.</p></div>
+  <div><p>Solo la ves tú. Nunca se envía, no se guarda en el servidor y Claude no la ve. Vive en ese equipo, cifrada, y sigue a la conversación aunque la archives.</p></div>
+ </div>
+</section>
+
+<section id="escribir" data-ayuda="h-firmas">
+ <h2>Escribir y responder</h2>
+ <div class="two">
+  <div><ul>
+   <li><b>Nuevo</b> <kbd>c</kbd>, <b>responder</b> <kbd>r</kbd> y <b>reenviar</b> <kbd>w</kbd>. <kbd>Ctrl</kbd>+<kbd>Enter</kbd> envía.</li>
+   <li><b>Formato:</b> letra, tamaño, colores, enlaces, viñetas, numeración y alineación.</li>
+   <li><b>Destinatarios:</b> al escribir un nombre aparecen las personas con quienes ya has hablado.</li>
+   <li><b>Menciones:</b> escribe <kbd>@</kbd> y un nombre. La persona queda en el texto y se suma en CC. Si es de fuera de tu empresa, la app te avisa.</li>
+   <li><b>Imágenes:</b> pégalas con <kbd>Ctrl</kbd>+<kbd>V</kbd> y haz clic en ellas para cambiar su tamaño.</li>
+   <li><b>Adjuntos:</b> hasta 20 MB por correo; también puedes arrastrarlos.</li>
+   <li><b>Reenviar</b> incluye los adjuntos originales. Puedes quitar los que no quieras.</li>
+   <li><b>Firmas:</b> crea varias en <b>Ajustes → Firmas</b> y elige una para correos nuevos y otra para respuestas.</li>
+   <li><b>Borradores a salvo:</b> si la app se cierra, al volver te ofrece recuperar el texto. Los adjuntos hay que ponerlos de nuevo.</li></ul></div>
+  <figure><img src="img/nuevo-correo.jpg" width="1056" height="1152" loading="lazy" alt="Ventana de nuevo correo con formato, lista con viñetas y firma"><figcaption>La firma se agrega sola.</figcaption></figure>
+ </div>
+</section>
+
+<section id="delegar">
+ <h2>Delegar, agendar y reunirse</h2>
+ <div class="two">
+  <div><h3>Delegar <kbd>5</kbd></h3>
+   <p>Elige a la persona, escribe una instrucción y pon una fecha si la necesitas. Luego decide cómo avisarle:</p>
+   <ul><li><b>Reenviarle el correo</b>, si no está en la conversación.</li><li><b>Escribirle solo a esa persona</b> o <b>responder a todos</b>, si ya está.</li><li><b>Solo anotar</b>, sin avisarle a nadie.</li></ul>
+   <p>Nada se envía solo: MailBranch prepara el texto y tú lo revisas.</p></div>
+  <figure><img src="img/delegar.jpg" width="840" height="912" loading="lazy" alt="Ventana para delegar una conversación, con persona, instrucción, fecha y forma de avisar"></figure>
+ </div>
+ <div class="two">
+  <figure><img src="img/delegados.jpg" width="1545" height="495" loading="lazy" alt="Vista Delegados agrupada por persona, con una delegación vencida y otra respondida"><figcaption>En Delegados, lo pendiente aparece agrupado por persona.</figcaption></figure>
+  <div><h3>Ideal para un 1:1</h3><p>Abre <b>Delegados</b> y verás los días que lleva cada tema, la fecha y si está <b>vencido</b>. Si la persona contesta con copia a ti, aparece <b>respondió</b>.</p></div>
+ </div>
+ <div class="two">
+  <div><h3>Agendar <kbd>6</kbd></h3>
+   <p>La app propone la fecha que encuentra en la invitación, el asunto o el texto, y te dice de dónde la sacó.</p>
+   <p>Cuando pasa la hora, te pregunta cómo quedó: <b>Resuelto</b>, <b>Quedaron acuerdos</b> o <b>Debo enviar algo</b>. Agendar no crea nada en tu calendario.</p></div>
+  <figure><img src="img/agendar.jpg" width="840" height="471" loading="lazy" alt="Ventana Agendar con la fecha y la hora tomadas de la invitación"></figure>
+ </div>
+ <div class="two">
+  <figure><img src="img/invitacion.jpg" width="1056" height="675" loading="lazy" alt="Invitación de calendario con los botones Aceptar, Quizás, Rechazar y Agregar a Google Calendar"></figure>
+  <div><h3>Invitaciones</h3>
+   <p>Ves el día en tu hora local, el lugar y el enlace. <b>Aceptar</b>, <b>Quizás</b> o <b>Rechazar</b> le responde a quien organiza, después de que confirmes.</p>
+   <p>Al aceptar, el correo pasa a <b>Agendado</b>. Para llevarla a tu calendario, usa <b>Agregar a Google Calendar</b>.</p></div>
+ </div>
+</section>
+
+<section id="ordenar" data-ayuda="h-proyectos">
+ <h2>Proyectos y reglas</h2>
+ <div class="two">
+  <div><h3>Proyectos</h3>
+   <p>Un proyecto junta todos los correos que llevan sus etiquetas. Puede ser un cliente, una obra o un área.</p>
+   <ul><li><b>A mano:</b> clic derecho → <b>Proyecto</b>, o el selector del correo abierto.</li>
+   <li><b>Por criterio:</b> en <b>Clasificar automáticamente…</b> escribe un texto del asunto, como <code>PORT-</code>, o un remitente, como <code>@cliente.example</code>.</li>
+   <li><b>Por herencia:</b> una respuesta entra al proyecto de su conversación.</li>
+   <li><b>Clasificar la Entrada ahora</b> aplica tus criterios a los últimos 500 correos.</li></ul></div>
+  <figure><img src="img/proyectos.jpg" width="1470" height="918" loading="lazy" alt="Ajustes de proyectos con nombre, color, etiquetas y criterios automáticos"></figure>
+ </div>
+ <div class="two" data-ayuda="h-reglas">
+  <figure><img src="img/reglas.jpg" width="1470" height="918" loading="lazy" alt="Ajustes de reglas con tres ejemplos activos"></figure>
+  <div><h3>Reglas</h3>
+   <p>Miran el remitente, el asunto o el destinatario de cada correo nuevo. Pueden moverlo, etiquetarlo o marcarlo como leído, incluso con una espera en minutos.</p>
+   <ul><li><b>Boletines:</b> si el remitente contiene <code>newsletter@tienda.example</code>, mover a Archivados.</li>
+   <li><b>Permisos:</b> si viene de <code>avisos@rrhh.example</code>, etiquetar <code>por-responder, personas</code>.</li></ul>
+   <p>El triángulo aplica la regla a lo que ya está en la Entrada. Úsalo para probarla.</p></div>
+ </div>
+</section>
+
+<section id="claude" data-ayuda="h-claude" data-herramientas="list_folders list_tags search_messages read_thread read_attachment open_message tag_messages organize_messages create_draft update_draft list_delegations list_scheduled list_drafts">
+ <h2>Usarlo con Claude</h2>
+ <div class="two">
+  <div><p>Es opcional y viene desactivado. Necesitas la app de escritorio de Claude.</p>
+   <ol><li>En <b>Ajustes → Claude</b>, marca <b>Permitir que Claude use MailBranch en este equipo</b>.</li><li>Presiona <b>Agregar a Claude Desktop</b>.</li><li>Cierra Claude por completo y ábrelo de nuevo.</li></ol>
+   <h3>Prueba pidiéndole</h3>
+   <ul><li>“¿Qué correos del portal siguen por responder?”</li><li>“Resume la conversación con el proveedor y su adjunto.”</li><li>“¿Qué tengo delegado y vencido? ¿Y agendado esta semana?”</li><li>“Prepárale una respuesta a Tomás diciendo que lo reviso mañana.”</li></ul>
+   <p>Claude puede buscar, leer, etiquetar, archivar, mover y dejar borradores. <b>Decidimos no darle permiso para enviar ni borrar:</b> esos pasos siempre los das tú.</p></div>
+  <figure><img src="img/borrador-claude.jpg" width="1056" height="1152" loading="lazy" alt="Conversación con el aviso Claude dejó un borrador y el botón Revisar y enviar"><figcaption>El borrador aparece en la conversación y lo envías tú.</figcaption></figure>
+ </div>
+</section>
+
+<section id="ajustes" data-ayuda="h-equipos">
+ <h2>Déjala a tu gusto</h2>
+ <div id="apariencia"><h3>Tema claro, oscuro o el de tu sistema</h3>
+ <p>MailBranch parte en oscuro. Para cambiarlo, ve a <b>Ajustes → General → Apariencia</b> y elige <b>Oscuro</b>, <b>Claro</b> o <b>Según el sistema</b>. Con esta última cambia junto con tu equipo, por ejemplo al anochecer si lo tienes programado. Cada equipo guarda su propia elección.</p></div>
+ <div class="two">
+  <figure><img src="img/claro.jpg" width="1920" height="1230" loading="lazy" alt="MailBranch en tema claro"><figcaption>Claro</figcaption></figure>
+  <figure><img src="img/conversacion.jpg" width="1920" height="1230" loading="lazy" alt="La misma conversación en tema oscuro"><figcaption>Oscuro</figcaption></figure>
+ </div>
+ <h3 class="sub">Todos los ajustes</h3>
+ <p>Abre los ajustes con <kbd>Ctrl</kbd>+<kbd>,</kbd> o desde <b>Ajustes…</b>, al final de la barra lateral.</p>
+ <table class="stack"><thead><tr><th>Sección</th><th>Qué puedes cambiar</th></tr></thead><tbody>
+  <tr data-ajuste="general"><td><b>General</b></td><td>Tema oscuro, claro o según el sistema. Avisos de correo nuevo. Marca o número en el ícono. Buscar actualizaciones.</td></tr>
+  <tr data-ajuste="cuenta"><td><b>Cuenta</b></td><td>Proveedor, correo, contraseña, tu nombre y los servidores.</td></tr>
+  <tr data-ajuste="proyectos"><td><b>Proyectos</b></td><td>Nombre, color, etiquetas, criterios automáticos y herencia en las respuestas.</td></tr>
+  <tr data-ajuste="etiquetas"><td><b>Etiquetas</b></td><td>Todas las etiquetas de tu correo, cuántos mensajes tiene cada una y cuáles no están en un proyecto.</td></tr>
+  <tr data-ajuste="reglas"><td><b>Reglas</b></td><td>Crear, ordenar, probar, pausar o eliminar reglas.</td></tr>
+  <tr data-ajuste="firmas"><td><b>Firmas</b></td><td>Tus firmas, con formato e imagen, y cuál se usa en cada caso.</td></tr>
+  <tr data-ajuste="sync"><td><b>Sincronización y respaldo</b></td><td>Compartir la configuración entre tus equipos, y exportarla o importarla.</td></tr>
+  <tr data-ajuste="claude"><td><b>Claude</b></td><td>Permitir o quitar el acceso, y ver su actividad reciente.</td></tr>
+ </tbody></table>
+ <h3>El menú</h3>
+ <p>En Windows y Linux se abre con el botón de tres líneas o <kbd>F10</kbd>. En Mac está arriba, en la barra del sistema.</p>
+ <table class="stack" id="menu"><thead><tr><th>Menú</th><th>Opciones</th></tr></thead><tbody>
+  <tr><td><b>Archivo</b></td><td>Nuevo correo, Actualizar, Importar configuración…, Exportar configuración…, Ajustes…</td></tr>
+  <tr><td><b>Edición</b></td><td>Deshacer, Rehacer, Cortar, Copiar, Pegar, Pegar sin formato, Seleccionar todo, Buscar correos</td></tr>
+  <tr><td><b>Ver</b></td><td>Ir a (Entrada, Por responder, Esperando respuesta, Delegados, Seguimiento, Agendados, Resueltos), Mostrar u ocultar barra lateral, Alternar vista chat y correo, Ampliar o reducir el correo, Tamaño normal, Acercar, Alejar</td></tr>
+  <tr><td><b>Mensaje</b></td><td>Responder, Responder a todos, Reenviar, Estado (los seis, más Quitar estado), Marcar como leído o no leído, Archivar, Mover a…, Eliminar</td></tr>
+  <tr><td><b>Ayuda</b></td><td>Ayuda de MailBranch, Atajos de teclado, Buscar actualizaciones…</td></tr>
+ </tbody></table>
+ <div class="two">
+  <div><h3>En otro equipo</h3><p>Instala MailBranch y conecta la misma cuenta. Tus proyectos, reglas, firmas, filtros, delegaciones y fechas agendadas llegan solos. La contraseña y las notas privadas no viajan.</p><p>Todo eso se guarda en una carpeta <b>MailBranch</b> de tu correo. No borres lo que hay ahí.</p></div>
+  <div id="actualizar"><h3>Buscar actualizaciones</h3>
+   <p>Ve a <b>Ajustes → General → Actualizaciones</b> y presiona <b>Buscar actualizaciones</b>. También llegas desde el menú <b>Ayuda → Buscar actualizaciones…</b> La versión que tienes aparece junto al nombre de la app, arriba a la izquierda.</p>
+   <ul><li><b>La app también busca sola</b> cada seis horas y te avisa en la ventana.</li>
+   <li><b>Windows y AppImage:</b> la descarga y te ofrece <b>Reiniciar para actualizar</b>.</li>
+   <li><b>Mac y <code>.deb</code>:</b> te ofrece <b>Descargar</b> y tú instalas la nueva encima. Tus datos se mantienen.</li>
+   <li><b>Si la abres desde el código</b> (<code>iniciar.bat</code>, <code>prueba.bat</code> o <code>prueba.command</code>), esa sección muestra tu versión, sin el botón. Se actualiza trayendo los cambios con Pull en GitHub Desktop y abriendo la app de nuevo.</li></ul></div>
+ </div>
+</section>
+
+<section id="atajos" data-ayuda="h-atajos">
+ <h2>Atajos de teclado</h2>
+ <p>En Mac, usa <kbd>⌘</kbd> donde dice <kbd>Ctrl</kbd>. Dentro de la app, <kbd>?</kbd> abre la ayuda.</p>
+ <div class="two">
+  <table><tbody>
+   <tr><td><kbd>1</kbd> a <kbd>6</kbd></td><td>Poner o quitar un estado</td></tr>
+   <tr><td><kbd>0</kbd></td><td>Quitar el estado</td></tr>
+   <tr><td><kbd>c</kbd></td><td>Nuevo correo</td></tr>
+   <tr><td><kbd>r</kbd></td><td>Responder</td></tr>
+   <tr><td><kbd>w</kbd></td><td>Reenviar</td></tr>
+   <tr><td><kbd>e</kbd></td><td>Archivar</td></tr>
+   <tr><td><kbd>Supr</kbd></td><td>Eliminar (en Mac, <kbd>⌘</kbd>+<kbd>⌫</kbd>)</td></tr>
+   <tr><td><kbd>j</kbd> / <kbd>k</kbd></td><td>Correo siguiente o anterior</td></tr>
+   <tr><td><kbd>↑</kbd> / <kbd>↓</kbd></td><td>Recorrer la lista</td></tr>
+   <tr><td><kbd>v</kbd></td><td>Vista chat o correo</td></tr>
+   <tr><td><kbd>f</kbd></td><td>Pantalla completa</td></tr>
+  </tbody></table>
+  <table><tbody>
+   <tr><td><kbd>Esc</kbd></td><td>Cerrar el correo</td></tr>
+   <tr><td><kbd>/</kbd> o <kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>Buscar</td></tr>
+   <tr><td><kbd>F5</kbd></td><td>Actualizar</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>Enter</kbd></td><td>Enviar</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Deshacer archivar, mover o eliminar</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>N</kbd></td><td>Nuevo correo</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>R</kbd></td><td>Responder (con <kbd>Shift</kbd>, a todos)</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd></td><td>Reenviar</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>\</kbd></td><td>Barra lateral</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>,</kbd></td><td>Ajustes</td></tr>
+   <tr><td><kbd>?</kbd></td><td>Ayuda</td></tr>
+  </tbody></table>
+ </div>
+</section>
+
+<section id="saber">
+ <h2>Privacidad y límites</h2>
+ <div class="two">
+  <div><h3>Cómo cuida tus datos</h3><ul>
+   <li>Tu contraseña se guarda cifrada por el sistema en ese equipo. No se sincroniza ni se exporta.</li>
+   <li>En un Linux sin llavero, la contraseña no se guarda y se pide al abrir. Ahí las notas privadas quedan sin cifrar.</li>
+   <li>Las imágenes que un correo carga desde internet se bloquean, porque suelen avisar que lo abriste.</li>
+   <li>Eliminar mueve a la Papelera. MailBranch no borra tus correos para siempre.</li>
+   <li>Si activas Claude, él procesa lo que lee. Revisa antes las políticas de tu empresa.</li></ul></div>
+  <div><h3>Lo que conviene saber antes</h3><ul>
+   <li>Usa una sola cuenta de correo a la vez y no tiene app para el teléfono.</li>
+   <li>Las reglas y la clasificación automática funcionan solo con la app abierta.</li>
+   <li>La Entrada y las carpetas muestran los 80 mensajes más recientes. Los anteriores se encuentran con la búsqueda, y los que tienen estado o proyecto, en su vista.</li>
+   <li>La búsqueda mira el asunto y las personas, no el texto del correo.</li>
+   <li>Todavía no se conecta con Microsoft 365, que exige otra forma de iniciar sesión.</li>
+   <li>En Gmail, los estados y proyectos no se ven como etiquetas en la web. Lo archivado queda en <b>Todos</b>.</li></ul></div>
+ </div>
+</section>
+
+<section id="problemas">
+ <h2>Si algo no funciona</h2>
+ <details open><summary>Google rechaza la contraseña</summary><p>Debe ser la contraseña de aplicación de 16 letras, no la que usas para entrar a Gmail. En una cuenta de empresa, el administrador puede tener que autorizarla.</p></details>
+ <details><summary>Mac dice que la app “está dañada”</summary><p>Abre Terminal, ejecuta <code>xattr -cr /Applications/MailBranch.app</code> y vuelve a abrirla.</p></details>
+ <details><summary>El AppImage no abre en Ubuntu</summary><p>Usa el archivo <code>.deb</code>. Si prefieres el AppImage, puede faltar <code>libfuse2</code>.</p></details>
+ <details><summary>Arriba dice “Sin conexión”</summary><p>MailBranch no pudo revisar tu correo; pasa el cursor por el aviso para ver el motivo. Sigue intentando sola cada minuto, y también al volver la red o al despertar el equipo. Cuando todo va bien dice <b>Revisado</b> y la hora de la última revisión.</p></details>
+ <details><summary>Una regla no hace nada</summary><p>Revisa que esté activa y que la app esté abierta. Las reglas miran solo el correo nuevo: para el que ya llegó, presiona el triángulo.</p></details>
+ <details><summary>No aparece “respondió” en una delegación</summary><p>La persona debe contestar en la misma conversación y dejarte en copia.</p></details>
+ <details><summary>Claude no ve el correo</summary><p>MailBranch debe estar abierto y con el permiso activo en <b>Ajustes → Claude</b>. Después de agregarlo, cierra Claude por completo y ábrelo de nuevo.</p></details>
+</section>
+</main>
+<footer>
+ <p><b>¿Quieres probarlo?</b> <a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">Descarga la última versión</a> y sigue <a href="#empezar">los cuatro pasos</a>.</p>
+ <p>Las personas, empresas y correos de las capturas son inventados.</p>
+</footer>
+</body>
+</html>
