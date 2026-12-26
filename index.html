@@ -48,14 +48,14 @@ nav{background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,1
 .why{margin-top:28px}.why h3{font-size:19px}.why p{margin:0;color:var(--mute)}.why div{border-top:2px solid var(--ink);padding-top:14px}
 .step{counter-reset:s;list-style:none;padding:0;max-width:1160px;margin:28px auto 0}.step>li{counter-increment:s;position:relative;padding:0 0 34px 60px;margin:0}.step>li::before{content:counter(s);position:absolute;left:0;top:-5px;width:38px;height:38px;border-radius:50%;background:var(--fill);color:#fff;font-weight:700;display:grid;place-items:center}
 details{border-bottom:1px solid var(--line);padding:4px 0}summary{cursor:pointer;font-weight:600;padding:12px 0}details>:last-child{margin-bottom:16px}
-footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0 8px}footer>p{margin-inline:auto;max-width:1160px}
+footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0 8px}footer>p{margin-inline:auto;max-width:1160px}footer .by{margin-top:32px;text-align:center}
 @media(max-width:600px){header img{aspect-ratio:5/6;object-fit:cover;object-position:right}.step>li{padding-left:0}.step>li::before{position:static;margin-bottom:10px}.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}}
 </style>
 </head>
 <body>
 <header>
  <div class="in">
-  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.25</b></span></div>
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.26</b></span></div>
   <h1>Tu correo, ordenado por lo que falta hacer</h1>
   <p>MailBranch muestra qué te toca responder, qué esperas de otros y qué delegaste, por proyecto. Funciona con tu cuenta de siempre, en Windows, Mac y Linux.</p>
   <div class="go"><a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">Descargar MailBranch</a><a href="#empezar">Cómo empezar</a></div>
@@ -69,7 +69,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
  <h2>Por qué usarlo</h2>
  <p>En una bandeja común, lo leído se pierde aunque siga pendiente. Aquí cada conversación tiene un estado y un proyecto, así que nada depende de tu memoria.</p>
  <div class="two why">
-  <div><h3>Sabes a quién le toca</h3><p>Seis estados responden quién debe dar el siguiente paso: tú, la otra persona o alguien de tu equipo.</p></div>
+  <div><h3>Sabes a quién le toca</h3><p>Seis estados responden quién debe dar el siguiente paso: tú, la otra persona o alguien de tu equipo. Si quieres, también te avisa cuando nadie contesta a tiempo.</p></div>
   <div><h3>Lees conversaciones, no citas repetidas</h3><p>Los correos se ven como un chat, con el historial citado separado por persona y fecha. También ves quién entró o salió de la copia.</p></div>
   <div><h3>Delegas sin perder el hilo</h3><p>Anotas a quién, qué y para cuándo. Ves los días que lleva, lo vencido y si la persona ya respondió.</p></div>
   <div><h3>Se ordena solo</h3><p>Las reglas y los proyectos clasifican el correo nuevo. Las respuestas heredan el proyecto de su conversación.</p></div>
@@ -122,7 +122,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
   <div><h3>Una rutina que funciona</h3>
    <ol><li><b>Al empezar</b>, entra a la <b>Entrada</b> y filtra por <b>Sin estado</b>. Es lo que falta clasificar.</li>
    <li><b>Luego</b> trabaja en <b>Por responder</b>, de arriba abajo.</li>
-   <li><b>Antes de una reunión</b>, abre el proyecto o <b>Delegados</b> para ver qué está pendiente.</li>
+   <li><b>Antes de una reunión</b>, abre el proyecto o <b>Delegados</b> para ver qué está pendiente. Si activaste la <a href="#ayudas">vista por persona</a>, ahí está todo lo que tienes con alguien.</li>
    <li><b>Al cerrar la semana</b>, revisa <b>Esperando respuesta</b> y <b>Seguimiento</b>. Insiste o marca <b>Resuelto</b>.</li></ol></div>
   <figure><img src="img/clic-derecho.jpg" width="1920" height="1230" loading="lazy" alt="Menú de clic derecho sobre una conversación, con la lista de estados abierta"><figcaption>Si prefieres el mouse, el clic derecho tiene todas las acciones.</figcaption></figure>
  </div>
@@ -138,7 +138,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
    <li><b>Adjuntos:</b> clic para abrirlos; clic derecho para <b>Guardar como…</b> Los ejecutables solo se pueden guardar.</li>
    <li><b>Leído:</b> si recorres la lista con las flechas, un correo sigue sin leer hasta que te quedas unos dos segundos.</li></ul></div>
   <div><h3>La lista</h3><ul>
-   <li><b>Al día sin interrumpirte:</b> lo nuevo aparece arriba y las demás filas se deslizan. Mientras se actualiza puedes seguir trabajando en la lista.</li>
+   <li><b>Al día sin interrumpirte:</b> lo nuevo aparece arriba y las demás filas se deslizan. Mientras se actualiza puedes seguir trabajando en la lista. Al volver a una sección ves de inmediato lo último que mostró.</li>
    <li><b>Filtros:</b> en la Entrada y en cada proyecto filtras por estado. <b>Es</b> muestra solo los marcados y <b>No es</b> los oculta.</li>
    <li><b>Buscar:</b> <kbd>/</kbd> busca por asunto o persona. <b>Ver más resultados</b> trae los más antiguos.</li>
    <li><b>Varias a la vez:</b> <kbd>Ctrl</kbd> o <kbd>Shift</kbd> más clic selecciona varias conversaciones. El cambio se aplica a todas.</li>
@@ -225,6 +225,14 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
   <li><b>Próximas fechas:</b> lo agendado y los plazos de lo delegado.</li>
   <li><b>Acuerdos:</b> clic derecho en un mensaje → <b>Marcar como acuerdo…</b> Queda en la ficha con el enlace a ese mensaje. No se envía a nadie. Si conectas <a href="#claude">Claude</a>, puede leerlos.</li></ul>
   <p>Se arma con los estados que ya pones en tus correos, así que no hay nada más que llenar. Cada sección lleva el color de su estado en la barra lateral.</p></div>
+ <div id="ayudas"><h3>Ayudas de seguimiento (opcional)</h3>
+  <p>Son tres, sirven sin la ficha y <b>vienen apagadas</b>. Activa solo las que quieras en <b>Ajustes → General</b>. Ninguna envía correos por su cuenta.</p>
+  <figure><img src="img/plazo.jpg" width="1920" height="1230" loading="lazy" alt="Por responder con un compromiso para hoy y una conversación que nadie respondió a tiempo"></figure>
+  <ul class="note"><li><b>Plazo en Esperando respuesta:</b> al responder eliges <b>Si no responde, avisarme en…</b> Si llega el día y esa persona no contestó, la conversación aparece arriba en <b>Por responder</b>. <b>Insistir</b> deja escrito el mensaje para que lo revises y <b>Esperar más</b> le da más tiempo. Lo habitual son 3 días hábiles, de lunes a viernes, sin descontar feriados.</li>
+  <li><b>Vista por persona:</b> en <b>Personas</b>, en la barra lateral, ves lo que tienes abierto con cada quien en todos tus proyectos: lo que esperas, lo que te toca y lo agendado. También se abre al pulsar un nombre en un correo.</li>
+  <li><b>Lo que prometes:</b> si escribes “te lo mando el viernes”, te ofrece recordarlo. Si aceptas, lo ves en un recuadro amarillo al abrir la conversación y ese día aparece en <b>Por responder</b>. Ahí lo marcas <b>Listo</b> o eliges <b>Otra fecha</b>. Quien recibe el correo no ve nada.</li></ul>
+  <figure style="max-width:660px;margin-bottom:28px"><img src="img/compromiso.jpg" width="1056" height="540" loading="lazy" alt="Conversación con el recuadro amarillo Tu recordatorio, solo lo ves tú, y los botones Listo y Otra fecha"></figure>
+  <figure><img src="img/persona.jpg" width="1920" height="1230" loading="lazy" alt="Todo lo abierto con una persona: lo que esperas, lo que te toca y lo agendado"></figure></div>
 </section>
 
 <section id="claude" data-ayuda="h-claude" data-herramientas="list_folders list_tags search_messages read_thread read_attachment open_message tag_messages organize_messages create_draft update_draft list_delegations list_scheduled list_agreements list_drafts list_projects save_project list_rules propose_rule propose_folder_removal">
@@ -237,7 +245,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
    <p>Claude puede buscar, leer, etiquetar, archivar, mover y dejar borradores. También lee los acuerdos que marcas, sin cambiarlos, y puede crear o editar proyectos. <b>Decidimos no darle permiso para enviar ni borrar:</b> esos pasos siempre los das tú.</p>
    <h3>Reglas y carpetas: Claude propone, tú apruebas</h3>
    <p>Si le pides crear, cambiar o quitar una regla, o eliminar una carpeta vacía, MailBranch te avisa y te muestra cómo quedaría. Se aplica solo cuando pulsas <b>Aprobar</b> en la app: decirle que sí a Claude en el chat no basta. Lo pendiente queda en <b>Ajustes → Claude</b>.</p></div>
-  <figure><img src="img/borrador-claude.jpg" width="1056" height="1152" loading="lazy" alt="Conversación con el aviso Claude dejó un borrador y el botón Revisar y enviar"><figcaption>El borrador aparece en la conversación y lo envías tú.</figcaption></figure>
+  <figure><img src="img/borrador-claude.jpg" width="1056" height="1152" loading="lazy" alt="Conversación con el aviso Claude dejó un borrador y el botón Revisar borrador"><figcaption>El borrador aparece en la conversación. <b>Revisar borrador</b> lo abre para corregirlo; no se envía hasta que pulsas <b>Enviar</b>.</figcaption></figure>
  </div>
 </section>
 
@@ -252,7 +260,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
  <h3 class="sub">Todos los ajustes</h3>
  <p>Abre los ajustes con <kbd>Ctrl</kbd>+<kbd>,</kbd> o desde <b>Ajustes…</b>, al final de la barra lateral.</p>
  <table class="stack"><thead><tr><th>Sección</th><th>Qué puedes cambiar</th></tr></thead><tbody>
-  <tr data-ajuste="general"><td><b>General</b></td><td>Tema oscuro, claro o según el sistema. Avisos de correo nuevo, con un botón para probarlos. Marca o número en el ícono. Fichas de tema, si quieres usarlas. Buscar actualizaciones.</td></tr>
+  <tr data-ajuste="general"><td><b>General</b></td><td>Tema oscuro, claro o según el sistema. Avisos de correo nuevo, con un botón para probarlos. Marca o número en el ícono. Fichas de tema y ayudas de seguimiento, si quieres usarlas. Buscar actualizaciones, y al final tu versión y quién desarrolló la app.</td></tr>
   <tr data-ajuste="cuenta"><td><b>Cuenta</b></td><td>Proveedor, correo, contraseña, tu nombre y los servidores.</td></tr>
   <tr data-ajuste="proyectos"><td><b>Proyectos</b></td><td>Nombre, color, etiquetas, criterios automáticos y herencia en las respuestas.</td></tr>
   <tr data-ajuste="etiquetas"><td><b>Etiquetas</b></td><td>Todas las etiquetas de tu correo, cuántos mensajes tiene cada una y cuáles no están en un proyecto.</td></tr>
@@ -271,7 +279,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
   <tr><td><b>Ayuda</b></td><td>Ayuda de MailBranch, Atajos de teclado, Buscar actualizaciones…</td></tr>
  </tbody></table>
  <div class="two">
-  <div><h3>En otro equipo</h3><p>Instala MailBranch y conecta la misma cuenta. Tus proyectos, reglas, firmas, filtros, delegaciones, fechas agendadas y acuerdos llegan solos. La contraseña y las notas privadas no viajan.</p><p>Todo eso se guarda en una carpeta <b>MailBranch</b> de tu correo. No borres lo que hay ahí.</p></div>
+  <div><h3>En otro equipo</h3><p>Instala MailBranch y conecta la misma cuenta. Tus proyectos, reglas, firmas, filtros, delegaciones, fechas agendadas, acuerdos, plazos y compromisos llegan solos. La contraseña y las notas privadas no viajan.</p><p>Todo eso se guarda en una carpeta <b>MailBranch</b> de tu correo. No borres lo que hay ahí.</p></div>
   <div id="actualizar"><h3>Buscar actualizaciones</h3>
    <p>Ve a <b>Ajustes → General → Actualizaciones</b> y presiona <b>Buscar actualizaciones</b>. También llegas desde el menú <b>Ayuda → Buscar actualizaciones…</b> La versión que tienes aparece junto al nombre de la app, arriba a la izquierda.</p>
    <ul><li><b>La app también busca sola</b> cada seis horas y te avisa en la ventana.</li>
@@ -348,6 +356,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
 <footer>
  <p><b>¿Quieres probarlo?</b> <a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">Descarga la última versión</a> y sigue <a href="#empezar">los cuatro pasos</a>.</p>
  <p>Las personas, empresas y correos de las capturas son inventados.</p>
+ <p class="by">MailBranch · Desarrollado por <a href="https://github.com/RMardonesT" target="_blank" rel="noopener">Ricardo Mardones</a></p>
 </footer>
 </body>
 </html>
