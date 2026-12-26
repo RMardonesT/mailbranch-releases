@@ -55,7 +55,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
 <body>
 <header>
  <div class="in">
-  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.24</b></span></div>
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.25</b></span></div>
   <h1>Tu correo, ordenado por lo que falta hacer</h1>
   <p>MailBranch muestra qué te toca responder, qué esperas de otros y qué delegaste, por proyecto. Funciona con tu cuenta de siempre, en Windows, Mac y Linux.</p>
   <div class="go"><a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">Descargar MailBranch</a><a href="#empezar">Cómo empezar</a></div>
@@ -227,14 +227,16 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
   <p>Se arma con los estados que ya pones en tus correos, así que no hay nada más que llenar. Cada sección lleva el color de su estado en la barra lateral.</p></div>
 </section>
 
-<section id="claude" data-ayuda="h-claude" data-herramientas="list_folders list_tags search_messages read_thread read_attachment open_message tag_messages organize_messages create_draft update_draft list_delegations list_scheduled list_agreements list_drafts">
+<section id="claude" data-ayuda="h-claude" data-herramientas="list_folders list_tags search_messages read_thread read_attachment open_message tag_messages organize_messages create_draft update_draft list_delegations list_scheduled list_agreements list_drafts list_projects save_project list_rules propose_rule propose_folder_removal">
  <h2>Usarlo con Claude</h2>
  <div class="two">
   <div><p>Es opcional y viene desactivado. Necesitas la app de escritorio de Claude.</p>
    <ol><li>En <b>Ajustes → Claude</b>, marca <b>Permitir que Claude use MailBranch en este equipo</b>.</li><li>Presiona <b>Agregar a Claude Desktop</b>.</li><li>Cierra Claude por completo y ábrelo de nuevo.</li></ol>
    <h3>Prueba pidiéndole</h3>
-   <ul><li>“¿Qué correos del portal siguen por responder?”</li><li>“Resume la conversación con el proveedor y su adjunto.”</li><li>“¿Qué tengo delegado y vencido? ¿Y agendado esta semana?”</li><li>“¿Qué acordamos en el portal este mes?”</li><li>“Prepárale una respuesta a Tomás diciendo que lo reviso mañana.”</li></ul>
-   <p>Claude puede buscar, leer, etiquetar, archivar, mover y dejar borradores. También lee los acuerdos que marcas, sin cambiarlos. <b>Decidimos no darle permiso para enviar ni borrar:</b> esos pasos siempre los das tú.</p></div>
+   <ul><li>“¿Qué correos del portal siguen por responder?”</li><li>“Resume la conversación con el proveedor y su adjunto.”</li><li>“¿Qué tengo delegado y vencido? ¿Y agendado esta semana?”</li><li>“¿Qué acordamos en el portal este mes?”</li><li>“Prepárale una respuesta a Tomás diciendo que lo reviso mañana.”</li><li>“Crea un proyecto para la bodega y clasifica ahí lo que llegue de @proveedor.example.”</li><li>“Propón una regla para que los permisos queden por responder.”</li></ul>
+   <p>Claude puede buscar, leer, etiquetar, archivar, mover y dejar borradores. También lee los acuerdos que marcas, sin cambiarlos, y puede crear o editar proyectos. <b>Decidimos no darle permiso para enviar ni borrar:</b> esos pasos siempre los das tú.</p>
+   <h3>Reglas y carpetas: Claude propone, tú apruebas</h3>
+   <p>Si le pides crear, cambiar o quitar una regla, o eliminar una carpeta vacía, MailBranch te avisa y te muestra cómo quedaría. Se aplica solo cuando pulsas <b>Aprobar</b> en la app: decirle que sí a Claude en el chat no basta. Lo pendiente queda en <b>Ajustes → Claude</b>.</p></div>
   <figure><img src="img/borrador-claude.jpg" width="1056" height="1152" loading="lazy" alt="Conversación con el aviso Claude dejó un borrador y el botón Revisar y enviar"><figcaption>El borrador aparece en la conversación y lo envías tú.</figcaption></figure>
  </div>
 </section>
