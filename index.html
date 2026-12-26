@@ -55,7 +55,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
 <body>
 <header>
  <div class="in">
-  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.23</b></span></div>
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.24</b></span></div>
   <h1>Tu correo, ordenado por lo que falta hacer</h1>
   <p>MailBranch muestra qué te toca responder, qué esperas de otros y qué delegaste, por proyecto. Funciona con tu cuenta de siempre, en Windows, Mac y Linux.</p>
   <div class="go"><a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">Descargar MailBranch</a><a href="#empezar">Cómo empezar</a></div>
@@ -144,7 +144,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
    <li><b>Varias a la vez:</b> <kbd>Ctrl</kbd> o <kbd>Shift</kbd> más clic selecciona varias conversaciones. El cambio se aplica a todas.</li>
    <li><b>Deshacer:</b> si archivas, mueves o eliminas por error, presiona <b>Deshacer</b> o <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
    <li><b>Boletines:</b> reúne los correos automáticos y los que traen enlace para desuscribirse.</li>
-   <li><b>Carpetas:</b> al final de la barra lateral están Enviados, Archivados, Papelera y las tuyas.</li>
+   <li><b>Carpetas:</b> al final de la barra lateral están Enviados, Archivados, Papelera y las tuyas. Para eliminar una tuya que ya no uses, clic derecho → <b>Eliminar carpeta…</b>. Solo elimina carpetas vacías y avisa si una regla todavía la usa.</li>
    <li><b>Más espacio:</b> el primer botón de arriba a la izquierda, o <kbd>Ctrl</kbd>+<kbd>\</kbd>, desliza la barra lateral para ocultarla o mostrarla.</li></ul></div>
  </div>
  <div class="two" data-ayuda="h-notas">
@@ -223,18 +223,18 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
   <ul><li><b>Te toca a ti:</b> lo que está por responder y lo que esperabas o delegaste y ya te contestaron. Con <b>Sigo esperando</b> lo devuelves si aún falta algo.</li>
   <li><b>Lo tienen otros:</b> lo que esperas y lo delegado, por persona. <b>Insistir</b> te deja una respuesta escrita para revisar y enviar.</li>
   <li><b>Próximas fechas:</b> lo agendado y los plazos de lo delegado.</li>
-  <li><b>Acuerdos:</b> clic derecho en un mensaje → <b>Marcar como acuerdo…</b> Queda en la ficha con el enlace a ese mensaje. No se envía a nadie.</li></ul>
+  <li><b>Acuerdos:</b> clic derecho en un mensaje → <b>Marcar como acuerdo…</b> Queda en la ficha con el enlace a ese mensaje. No se envía a nadie. Si conectas <a href="#claude">Claude</a>, puede leerlos.</li></ul>
   <p>Se arma con los estados que ya pones en tus correos, así que no hay nada más que llenar. Cada sección lleva el color de su estado en la barra lateral.</p></div>
 </section>
 
-<section id="claude" data-ayuda="h-claude" data-herramientas="list_folders list_tags search_messages read_thread read_attachment open_message tag_messages organize_messages create_draft update_draft list_delegations list_scheduled list_drafts">
+<section id="claude" data-ayuda="h-claude" data-herramientas="list_folders list_tags search_messages read_thread read_attachment open_message tag_messages organize_messages create_draft update_draft list_delegations list_scheduled list_agreements list_drafts">
  <h2>Usarlo con Claude</h2>
  <div class="two">
   <div><p>Es opcional y viene desactivado. Necesitas la app de escritorio de Claude.</p>
    <ol><li>En <b>Ajustes → Claude</b>, marca <b>Permitir que Claude use MailBranch en este equipo</b>.</li><li>Presiona <b>Agregar a Claude Desktop</b>.</li><li>Cierra Claude por completo y ábrelo de nuevo.</li></ol>
    <h3>Prueba pidiéndole</h3>
-   <ul><li>“¿Qué correos del portal siguen por responder?”</li><li>“Resume la conversación con el proveedor y su adjunto.”</li><li>“¿Qué tengo delegado y vencido? ¿Y agendado esta semana?”</li><li>“Prepárale una respuesta a Tomás diciendo que lo reviso mañana.”</li></ul>
-   <p>Claude puede buscar, leer, etiquetar, archivar, mover y dejar borradores. <b>Decidimos no darle permiso para enviar ni borrar:</b> esos pasos siempre los das tú.</p></div>
+   <ul><li>“¿Qué correos del portal siguen por responder?”</li><li>“Resume la conversación con el proveedor y su adjunto.”</li><li>“¿Qué tengo delegado y vencido? ¿Y agendado esta semana?”</li><li>“¿Qué acordamos en el portal este mes?”</li><li>“Prepárale una respuesta a Tomás diciendo que lo reviso mañana.”</li></ul>
+   <p>Claude puede buscar, leer, etiquetar, archivar, mover y dejar borradores. También lee los acuerdos que marcas, sin cambiarlos. <b>Decidimos no darle permiso para enviar ni borrar:</b> esos pasos siempre los das tú.</p></div>
   <figure><img src="img/borrador-claude.jpg" width="1056" height="1152" loading="lazy" alt="Conversación con el aviso Claude dejó un borrador y el botón Revisar y enviar"><figcaption>El borrador aparece en la conversación y lo envías tú.</figcaption></figure>
  </div>
 </section>
