@@ -55,7 +55,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
 <body>
 <header>
  <div class="in">
-  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.26</b></span></div>
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>MailBranch<span>Guía para la versión <b id="version">0.27</b></span></div>
   <h1>Tu correo, ordenado por lo que falta hacer</h1>
   <p>MailBranch muestra qué te toca responder, qué esperas de otros y qué delegaste, por proyecto. Funciona con tu cuenta de siempre, en Windows, Mac y Linux.</p>
   <div class="go"><a href="https://github.com/RMardonesT/mailbranch-releases/releases/latest">Descargar MailBranch</a><a href="#empezar">Cómo empezar</a></div>
@@ -87,8 +87,8 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
     <tr><td><b>Windows</b></td><td><code>.exe</code></td><td>Ábrelo. No pide permisos de administrador.</td></tr>
     <tr><td><b>Mac con chip Apple</b></td><td><code>mac-arm64.dmg</code></td><td>Ábrelo y arrastra MailBranch a Aplicaciones.</td></tr>
     <tr><td><b>Mac con Intel</b></td><td><code>mac-x64.dmg</code></td><td>Ábrelo y arrastra MailBranch a Aplicaciones.</td></tr>
-    <tr><td><b>Ubuntu o Debian</b></td><td><code>.deb</code></td><td>Doble clic, o <code>sudo apt install ./archivo.deb</code>.</td></tr>
-    <tr><td><b>Otro Linux</b></td><td><code>.AppImage</code></td><td>Dale permiso de ejecución y ábrelo, sin instalar.</td></tr>
+    <tr><td><b>Ubuntu o Debian</b></td><td><code>.deb</code></td><td>Doble clic, o <code>sudo apt install ./archivo.deb</code>. Después ábrela desde el menú de aplicaciones, sin <code>sudo</code>.</td></tr>
+    <tr><td><b>Otro Linux</b></td><td><code>.AppImage</code></td><td>Dale permiso con <code>chmod +x archivo.AppImage</code> y ábrelo con <code>./archivo.AppImage</code>, sin <code>sudo</code>. No se instala.</td></tr>
    </tbody></table></li>
   <li><h3>Ábrela por primera vez</h3>
    <p>La app aún no tiene firma de Microsoft ni de Apple, así que tu equipo mostrará un aviso.</p>
@@ -140,7 +140,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
   <div><h3>La lista</h3><ul>
    <li><b>Al día sin interrumpirte:</b> lo nuevo aparece arriba y las demás filas se deslizan. Mientras se actualiza puedes seguir trabajando en la lista. Al volver a una sección ves de inmediato lo último que mostró.</li>
    <li><b>Filtros:</b> en la Entrada y en cada proyecto filtras por estado. <b>Es</b> muestra solo los marcados y <b>No es</b> los oculta.</li>
-   <li><b>Buscar:</b> <kbd>/</kbd> busca por asunto o persona. <b>Ver más resultados</b> trae los más antiguos.</li>
+   <li><b>Buscar:</b> <kbd>/</kbd> busca por asunto, persona, contenido o nombre de un adjunto, con o sin tildes, en la sección donde estás: un estado, un proyecto, una persona, los boletines o una carpeta. Un botón sobre los resultados pasa a <b>Todo el correo</b>, que es donde se busca desde la Entrada e incluye tus Enviados. Lo encontrado en el contenido o los adjuntos aparece al final, unos segundos después. En Agendados, Boletines y Personas se busca solo por asunto o persona. <b>Ver más resultados</b> trae los más antiguos.</li>
    <li><b>Varias a la vez:</b> <kbd>Ctrl</kbd> o <kbd>Shift</kbd> más clic selecciona varias conversaciones. El cambio se aplica a todas.</li>
    <li><b>Deshacer:</b> si archivas, mueves o eliminas por error, presiona <b>Deshacer</b> o <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
    <li><b>Boletines:</b> reúne los correos automáticos y los que traen enlace para desuscribirse.</li>
@@ -166,7 +166,8 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
    <li><b>Adjuntos:</b> hasta 20 MB por correo; también puedes arrastrarlos.</li>
    <li><b>Reenviar</b> incluye los adjuntos originales. Puedes quitar los que no quieras.</li>
    <li><b>Firmas:</b> crea varias en <b>Ajustes → Firmas</b> y elige una para correos nuevos y otra para respuestas.</li>
-   <li><b>Borradores a salvo:</b> si la app se cierra, al volver te ofrece recuperar el texto. Los adjuntos hay que ponerlos de nuevo.</li></ul></div>
+   <li><b>Borradores a salvo:</b> si la app se cierra, al volver te ofrece recuperar el texto. Los adjuntos hay que ponerlos de nuevo.</li>
+   <li><b>Carpeta Borradores:</b> haz clic en un borrador y se abre en el editor, con sus adjuntos, para corregirlo y enviarlo. Vale para los tuyos, los de Claude y los de otros programas. <b>Guardar</b> o <kbd>Ctrl</kbd>+<kbd>S</kbd> deja ahí el correo nuevo que estás escribiendo; si cierras un borrador con cambios, se guarda solo. <b>Descartar</b> lo lleva a la Papelera.</li></ul></div>
   <figure><img src="img/nuevo-correo.jpg" width="1056" height="1152" loading="lazy" alt="Ventana de nuevo correo con formato, lista con viñetas y firma"><figcaption>La firma se agrega sola.</figcaption></figure>
  </div>
 </section>
@@ -206,6 +207,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
    <ul><li><b>A mano:</b> clic derecho → <b>Proyecto</b>, o el selector del correo abierto.</li>
    <li><b>Por criterio:</b> en <b>Clasificar automáticamente…</b> escribe un texto del asunto, como <code>PORT-</code>, o un remitente, como <code>@cliente.example</code>.</li>
    <li><b>Por herencia:</b> una respuesta entra al proyecto de su conversación.</li>
+   <li><b>Orden:</b> arrastra un proyecto en la barra lateral para cambiarlo de lugar, o usa <kbd>Alt</kbd>+<kbd>↑</kbd> y <kbd>↓</kbd> sobre él (en Mac, <kbd>⌥</kbd>). Se ve igual en tus otros equipos.</li>
    <li><b>Clasificar la Entrada ahora</b> aplica tus criterios a los últimos 500 correos.</li></ul></div>
   <figure><img src="img/proyectos.jpg" width="1470" height="918" loading="lazy" alt="Ajustes de proyectos con nombre, color, etiquetas y criterios automáticos"></figure>
  </div>
@@ -245,7 +247,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
    <p>Claude puede buscar, leer, etiquetar, archivar, mover y dejar borradores. También lee los acuerdos que marcas, sin cambiarlos, y puede crear o editar proyectos. <b>Decidimos no darle permiso para enviar ni borrar:</b> esos pasos siempre los das tú.</p>
    <h3>Reglas y carpetas: Claude propone, tú apruebas</h3>
    <p>Si le pides crear, cambiar o quitar una regla, o eliminar una carpeta vacía, MailBranch te avisa y te muestra cómo quedaría. Se aplica solo cuando pulsas <b>Aprobar</b> en la app: decirle que sí a Claude en el chat no basta. Lo pendiente queda en <b>Ajustes → Claude</b>.</p></div>
-  <figure><img src="img/borrador-claude.jpg" width="1056" height="1152" loading="lazy" alt="Conversación con el aviso Claude dejó un borrador y el botón Revisar borrador"><figcaption>El borrador aparece en la conversación. <b>Revisar borrador</b> lo abre para corregirlo; no se envía hasta que pulsas <b>Enviar</b>.</figcaption></figure>
+  <figure><img src="img/borrador-claude.jpg" width="1056" height="1152" loading="lazy" alt="Conversación con el aviso Claude dejó un borrador y el botón Revisar borrador"><figcaption>El borrador aparece en la conversación. <b>Revisar borrador</b> lo abre para corregirlo; no se envía hasta que pulsas <b>Enviar</b>. Si es un correo nuevo, ábrelo desde la carpeta <b>Borradores</b>.</figcaption></figure>
  </div>
 </section>
 
@@ -311,6 +313,7 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
    <tr><td><kbd>/</kbd> o <kbd>Ctrl</kbd>+<kbd>F</kbd></td><td>Buscar</td></tr>
    <tr><td><kbd>F5</kbd></td><td>Actualizar</td></tr>
    <tr><td><kbd>Ctrl</kbd>+<kbd>Enter</kbd></td><td>Enviar</td></tr>
+   <tr><td><kbd>Ctrl</kbd>+<kbd>S</kbd></td><td>Guardar en Borradores el correo que escribes</td></tr>
    <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd></td><td>Deshacer archivar, mover o eliminar</td></tr>
    <tr><td><kbd>Ctrl</kbd>+<kbd>N</kbd></td><td>Nuevo correo</td></tr>
    <tr><td><kbd>Ctrl</kbd>+<kbd>R</kbd></td><td>Responder (con <kbd>Shift</kbd>, a todos)</td></tr>
@@ -345,7 +348,8 @@ footer{background:var(--fill);color:#fff}footer a{color:#fff}footer p{margin:0 0
  <h2>Si algo no funciona</h2>
  <details open><summary>Google rechaza la contraseña</summary><p>Debe ser la contraseña de aplicación de 16 letras, no la que usas para entrar a Gmail. En una cuenta de empresa, el administrador puede tener que autorizarla.</p></details>
  <details><summary>Mac dice que la app “está dañada”</summary><p>Abre Terminal, ejecuta <code>xattr -cr /Applications/MailBranch.app</code> y vuelve a abrirla.</p></details>
- <details><summary>El AppImage no abre en Ubuntu</summary><p>Usa el archivo <code>.deb</code>. Si prefieres el AppImage, puede faltar <code>libfuse2</code>.</p></details>
+ <details><summary>En Linux dice “Running as root without --no-sandbox”</summary><p>La abriste con <code>sudo</code>. Ábrela con tu usuario normal: desde el menú de aplicaciones, o escribiendo <code>mailbranch</code> en la terminal. Solo la instalación del <code>.deb</code> lleva <code>sudo</code>.</p></details>
+ <details><summary>En Linux dice “Permiso denegado”</summary><p><b>Con el <code>.deb</code>:</b> no se ejecuta, se instala. En la carpeta donde lo descargaste, usa <code>sudo apt install ./archivo.deb</code> y después abre MailBranch desde el menú de aplicaciones.</p><p><b>Con el AppImage:</b> falta el permiso de ejecución. Usa <code>chmod +x archivo.AppImage</code> y luego <code>./archivo.AppImage</code>, sin <code>sudo</code>.</p></details>
  <details><summary>No aparecen los avisos de correo nuevo</summary><p>Funcionan en Windows, Mac y Linux, pero el sistema puede bloquearlos. En <b>Ajustes → General</b> presiona <b>Probar aviso</b>: envía uno y te dice qué permiso revisar si no lo ves. En Windows y Mac, <b>Abrir permisos</b> te lleva ahí. Revisa también que no tengas activado <b>No molestar</b> o un modo de concentración.</p></details>
  <details><summary>Arriba dice “Sin conexión”</summary><p>MailBranch no pudo revisar tu correo; pasa el cursor por el aviso para ver el motivo. Sigue intentando sola cada minuto, y también al volver la red o al despertar el equipo. Cuando todo va bien dice <b>Revisado</b> y la hora de la última revisión.</p></details>
  <details><summary>Una regla no hace nada</summary><p>Revisa que esté activa y que la app esté abierta. Las reglas miran solo el correo nuevo: para el que ya llegó, presiona el triángulo.</p></details>
